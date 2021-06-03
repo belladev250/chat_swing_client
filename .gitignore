@@ -3,3 +3,5 @@
 .classpath
 .project
 out
+config.bat
+node_modules
